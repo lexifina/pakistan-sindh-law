@@ -1,0 +1,21 @@
+{
+ "corpus": "pk/sindh/acts",
+ "path": "pakistan/sindh/acts",
+ "acts": 34,
+ "future_branch": "future",
+ "publisher": "Law, Parliamentary Affairs and Criminal Prosecution Department, Government of Sindh",
+ "name": "Sindh",
+ "code": "PK-SD",
+ "language": "en",
+ "coverage": "34 acts, 34 dated versions from 2026-07-09 to 2026-10-23; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2026-07-09",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Law, Parliamentary Affairs and Criminal Prosecution Department, Government of Sindh.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
