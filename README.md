@@ -27,7 +27,7 @@ Each law's version is dated by the day its Sindh Code page says the codified tex
 
 ## How it is built
 
-Lexifina reads the sources listed here and records each act's dated versions, and the laws that made each change, in one corpus file. `tools/build.py` writes this repository from that file, and the same corpus always gives the same commit hashes; `REPRODUCE.md` gives the details and the checks. A model (Claude) wrote Lexifina's code; it wrote no legal text, and no model runs when the history is built.
+Lexifina reads the sources listed here and records each act's dated versions, and the laws that made each change, in one corpus file. `tools/build.py` writes this repository from that file, and the same corpus always gives the same commit hashes; `REPRODUCE.md` gives the details and the checks. A model wrote Lexifina's code; it wrote no legal text, and no model runs when the history is built.
 
 The text layer of each PDF (no OCR) becomes one file per section. The contents pages, the running head on later pages, page numbers, the "SCAN TO VERIFY" stamp and QR code that the site adds to each download, and footnote numbers are left out. The marginal note printed beside each section (its heading) is the file's heading line. The footnotes are kept in `data/amendments.csv`. The square brackets that mark amended words stay as printed. Chapter and part headings stand above the first section under them. Tables are read row by row.
 
